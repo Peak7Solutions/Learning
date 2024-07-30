@@ -25,4 +25,11 @@ types:
 
   /{ID}:
     get:
+        responses:
+            200: 
+                body:
+                    application/json:
+                        type: AmericanFlight
+                        examples:
+                            output: !include examples/AmericanFlightExample.raml
       
