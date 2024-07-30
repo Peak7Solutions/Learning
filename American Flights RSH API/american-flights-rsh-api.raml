@@ -1,2 +1,17 @@
 #%RAML 1.0
 title: american-flights-rsh-api
+
+/flights:
+  get:
+    queryParameters:
+        destination:
+          required: false
+          enum:
+            - SFO
+            - LAX
+            - CLE
+  post:
+
+  /{ID}:
+    get:
+      
