@@ -1,0 +1,10 @@
+{
+  "main": "american-flights-rsh-api.raml",
+  "name": "American Flights RSH API",
+  "classifier": "raml",
+  "apiVersion": "v1",
+  "descriptorVersion": "1.0.0",
+  "groupId": null,
+  "assetId": "american-flights-rsh-api",
+  "version": "1.0.0"
+}
