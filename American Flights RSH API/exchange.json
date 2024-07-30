@@ -23,6 +23,7 @@
   "classifier": "raml",
   "main": "american-flights-rsh-api.raml",
   "assetId": "american-flights-rsh-api",
-  "groupId": "null",
+  "groupId": "b1934976-68c5-4197-92eb-57b83deda8f1",
+  "organizationId": "b1934976-68c5-4197-92eb-57b83deda8f1",
   "name": "American Flights RSH API"
 }
