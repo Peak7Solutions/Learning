@@ -26,8 +26,8 @@
                 <configuration>
                     <sharedLibraries>
                         <sharedLibrary>
-                            <groupId>mysql</groupId>
-                            <artifactId>mysql-connector-java</artifactId>
+                            <groupId>com.microsoft.sqlserver</groupId>
+                            <artifactId>mssql-jdbc</artifactId>
                         </sharedLibrary>
                     </sharedLibraries>
                 </configuration>
@@ -67,9 +67,9 @@
             <classifier>mule-plugin</classifier>
         </dependency>
         <dependency>
-            <groupId>mysql</groupId>
-            <artifactId>mysql-connector-java</artifactId>
-            <version>8.0.29</version>
+            <groupId>com.microsoft.sqlserver</groupId>
+            <artifactId>mssql-jdbc</artifactId>
+            <version>12.6.3.jre11</version>
         </dependency>
         <dependency>
             <groupId>org.mule.connectors</groupId>

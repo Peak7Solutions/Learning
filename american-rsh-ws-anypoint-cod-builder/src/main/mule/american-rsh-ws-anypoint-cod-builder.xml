@@ -10,17 +10,17 @@
 
   <db:config name="Database_Config" doc:name="mySQL DB">
     <db:my-sql-connection
-     host="mudb.learn.mulesoft.com" 
-     port="3306" 
+     host="localhost" 
+     port="1443" 
      user="mule" 
      password="mule" 
-     database="training" />
+     database="AdventureWorksLT2022" />
   </db:config>
 
   <flow name="getFlights">
         <http:listener path="flights" config-ref="inbound-request" doc:name="HTTP /flights" doc:id="ddmerx" />
         <db:select doc:name="Query Flights" doc:id="bzxpvv" config-ref="Database_Config">
-            <db:sql>SELECT * FROM american</db:sql>
+            <db:sql>SELECT * FROM SalesLT.Product</db:sql>
         </db:select>
   </flow>
 </mule>
